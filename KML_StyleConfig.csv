@@ -1,0 +1,381 @@
+# =============================================================================
+# _LayerStyleIndex.csv - Layer CAD to KML Style Mapping Index (v2 - Corrected)
+# Generated from 4 template DWGs + user instructions
+# =============================================================================
+
+# PRINSIP: 1 KELOMPOK = 1 STYLING (warna, ikon, skala HARUS SAMA)
+# Kalo ada beda dalam 1 kelompok -> itu BUG, lapor ke gw.
+
+# CARA PAKAI:
+#   1. Semua baris CSV di bawah tinggal copy ke KML_StyleConfig.csv
+#   2. Yang [UNMAPPED] isi dulu Warna_Hex, Scale_Icon, URL_Icon
+#   3. Yang [EXCLUDED] diabaikan
+
+Layer_CAD,Folder_KML,Warna_Hex,Scale_Icon,URL_Icon
+
+# ======================================================================
+# POLES: 9-4 inch / 9m 4"
+# Style: NEW POLE 9-4 | Folder: NEW POLE 9-4 | Warna: #FF0000 | Scale: 0.8
+# ======================================================================
+NEW POLE 9-4,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 9m(4 inches),NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 9M 4INCH,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 9m(4 inches) FDT 1,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 9m(4 inches) FDT 2,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE ID 9m(4 inches),NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 9-4,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 9-4,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+PROPOSES NEW POLE 9m,NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 9m(5 inches),NEW POLE 9-4,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+
+# ======================================================================
+# POLES: 7-4 inch / 7m 4"
+# Style: NEW POLE 7-4 | Folder: NEW POLE 7-4 | Warna: #00FF00 | Scale: 0.8
+# ======================================================================
+NEW POLE 7-4,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(4 inches),NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(4 inches) FDT 1,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(4 inches) FDT 2,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(5 inches),NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE ID 7m(4 inches),NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7-4,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7'4,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 7-4,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+PROPOSED NEW POLE 7m,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+PROPOSED NEW POLE 7m 4',NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7M 2.5INCH FDT 1,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7M 2.5INCH FDT 2,NEW POLE 7-4,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+
+# ======================================================================
+# POLES: 7-3 inch / 7m 3"
+# Style: NEW POLE 7-3 | Folder: NEW POLE 7-3 | Warna: #00FFFF | Scale: 0.8
+# ======================================================================
+NEW POLE 7-3,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(3 inches),NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(3 inches) FDT 1,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(3 inches) FDT 2,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE HC,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE ID 7m(3 inches),NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7-3,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7'3,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 7-3,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 7'3,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID HC,NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+PROPOSED NEW POLE 7m 3',NEW POLE 7-3,00FFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+
+# ======================================================================
+# POLES: 7-2.5 inch / 7m 2.5"
+# Style: NEW POLE 7-2.5 | Folder: NEW POLE 7-2.5 | Warna: #AA00FF | Scale: 0.8
+# ======================================================================
+NEW POLE 7-2.5,NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE 7m(2.5 inches),NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+NEW POLE ID 7m (2.5 inches),NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+New Pole 7 (2.5 Inches),NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7-2.5,NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE 7'25,NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 7-2.5,NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID 7'25,NEW POLE 7-2.5,AA00FF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+
+# ======================================================================
+# EXISTING POLES (EMR / EXT / PARTNER)
+# Style: EXISTING POLE | Folder: EXISTING POLE EMR 7-4 | Warna: #FFFFFF | Scale: 0.8
+# ======================================================================
+EXISTING POLE,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE EMR 7-4,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE EMR 7-3,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE EMR 7-2.5,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE EMR 9-4,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE PARTNER 7-4,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXISTING POLE PARTNER 9-4,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXT EMR,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXT FM POLE,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+EXT POLE,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE EXT,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+POLE ID EXT,EXISTING POLE EMR 7-4,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png
+
+# ======================================================================
+# FAT
+# Style: FAT | Folder: FAT | Warna: #FFFF00 | Scale: 1.0
+# ======================================================================
+FAT,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT AREA,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT AREA A,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT AREA B,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT AREA FDT 1,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT AREA FDT 2,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT ARAR,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT CODE,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT DWG,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT FDT 1,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT FDT 2,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT ID,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT INFO,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT SP,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT TO FAT ARAR,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT_Info,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT_SNAPPED,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+CODING FAT FDT 1,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+NOMOR FAT,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+FAT SNDK - KELURAHAN TUNGGULO GORONTALO,FAT,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/triangle.png
+
+# ======================================================================
+# FDT
+# Style: FDT | Folder: FDT | Warna: #AA0000 | Scale: 1.0
+# ======================================================================
+FDT,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT AREA,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT DWG,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT ID,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT INFO,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT SP,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT STRUCTURE,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT STRUCTURE 288C,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT-Info,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+CODING FDT,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT AREA FDT 1,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FDT AREA FDT 2,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+KML FAT AND FDT,FDT,AA0000,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+
+# ======================================================================
+# CLOSURE / JOINT
+# Style: FO 144C | Folder: - | Warna: #FFFF00 | Scale: 1.0
+# ======================================================================
+CLOSURE,-,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+FIBER OPTIC CLOSURE,-,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+JOINT CLOSURE,-,FFFF00,1.0,http://maps.google.com/mapfiles/kml/shapes/cross-hairs.png
+
+# ======================================================================
+# CABLE: Distribution / Feeder / Span
+# Style: DISTRIBUTION CABLE | Folder: DISTRIBUTION CABLE | Warna: #00FF00 | Scale: 1.0
+# ======================================================================
+DISTRIBUTION CABLE,DISTRIBUTION CABLE,00FF00,3.0,-
+Distribution Micro Cable(48 cores),DISTRIBUTION CABLE,00FF00,3.0,-
+FEEDER,DISTRIBUTION CABLE,00FF00,3.0,-
+SPAN CABLE,DISTRIBUTION CABLE,00FF00,3.0,-
+
+# ======================================================================
+# CABLE: FO CORE (12C-288C) - Dikelompokkan ke DISTRIBUTION CABLE
+# Style: DISTRIBUTION CABLE | Folder: DISTRIBUTION CABLE | Polyline (no icon)
+# ======================================================================
+FO 12 CORE,DISTRIBUTION CABLE,00AAFF,3.0,-
+FO 24 CORE,DISTRIBUTION CABLE,00FF00,3.0,-
+FO 36 CORE,DISTRIBUTION CABLE,FF00FF,3.0,-
+FO 36 CORE.,DISTRIBUTION CABLE,FF00FF,3.0,-
+FO 48 CORE,DISTRIBUTION CABLE,AA00FF,3.0,-
+FO 48 CORE.,DISTRIBUTION CABLE,AA00FF,3.0,-
+FO 72 CORE,DISTRIBUTION CABLE,550000,3.0,-
+FO 96 CORE,DISTRIBUTION CABLE,FF0000,3.0,-
+FO 144 CORE,DISTRIBUTION CABLE,FFFF00,3.0,-
+FO 288 CORE,DISTRIBUTION CABLE,FFAA00,3.0,-
+ZTE_FO 24 CORE,DISTRIBUTION CABLE,00FF00,3.0,-
+
+# ======================================================================
+# SLING WIRE / STRAND
+# Style: SLING WIRE | Folder: SLING WIRE | Warna: #00FFFF | Scale: 3.0
+# ======================================================================
+SLING WIRE,SLING WIRE,00FFFF,3.0,-
+SLING WIRE A,SLING WIRE,00FFFF,3.0,-
+SLING WIRE B,SLING WIRE,00FFFF,3.0,-
+SPAN SLING,SLING WIRE,00FFFF,3.0,-
+SPAN KU,SLING WIRE,00FFFF,3.0,-
+STRAND AE,SLING WIRE,00FFFF,3.0,-
+STRAND UG,SLING WIRE,00FFFF,3.0,-
+STRAND UG DIST,SLING WIRE,00FFFF,3.0,-
+
+# ======================================================================
+# DROP WIRE / DUCT
+# Style: DROP WIRE | Folder: DROP WIRE | Warna: #3D3D3D | Scale: 3.0
+# ======================================================================
+DROP DUCT,DROP WIRE,3D3D3D,3.0,-
+DROP WIRE,DROP WIRE,3D3D3D,3.0,-
+
+# ======================================================================
+# HP COVER
+# Style: HP COVER | Folder: HP COVER | Warna: #00FF00 | Scale: 1.0
+# ======================================================================
+HP COVER,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+COVER,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+HP,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+HOME NUMBER FDT 1,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+HOME NUMBER FDT 2,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+Home Number,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+Home Number_PT,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+Home Number_PT_NUM,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+Homepass Number,HP COVER,00FF00,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+
+# ======================================================================
+# HP UNCOVER
+# Style: HP UNCOVER | Folder: HP UNCOVER | Warna: #FF0000 | Scale: 1.0
+# ======================================================================
+HP UNCOVER,HP UNCOVER,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+HP UN COVER,HP UNCOVER,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+REDUCE HP,HP UNCOVER,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+TAKEOUT,HP UNCOVER,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+TK,HP UNCOVER,FF0000,1.0,http://maps.google.com/mapfiles/kml/shapes/homegardenbusiness.png
+
+# ======================================================================
+# BOUNDARY FAT
+# Style: BOUNDARY FAT | Folder: BOUNDARY FAT | Warna: #009999 | Scale: 1.0
+# ======================================================================
+BOUNDARY FAT,BOUNDARY FAT,009999,1.0,-
+
+# ======================================================================
+# OLT / OTB / HUB / ONT
+# Style: OLT | Folder: OLT | Warna: #FFFFFF | Scale: 1.0
+# ======================================================================
+OLT,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+HUB,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+HUB CENTRAL OFFICE,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+SUB HUB,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+ONT-MDU,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+ONT-RES,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+OTB,OLT,FFFFFF,1.0,http://maps.google.com/mapfiles/kml/shapes/ranger_station.png
+
+# ======================================================================
+# HAND HOLE / PIT / PEDESTAL
+# Style: ??? (UNMAPPED - perlu ditentukan)
+# ======================================================================
+HAND HOLE 40x40x60,???,??????,1.0,?
+HAND HOLE 80x80x130,???,??????,1.0,?
+HH PIT 20x20x20,???,??????,1.0,?
+HH PIT 20x20x30 cm,???,??????,1.0,?
+HH PIT 40x40x60 cm,???,??????,1.0,?
+HH PIT 80x80x130 cm,???,??????,1.0,?
+PEDESTAL,???,??????,1.0,?
+UNDERGROUND pedestal,???,??????,1.0,?
+
+# ======================================================================
+# GUY
+# Style: ??? (UNMAPPED - perlu ditentukan)
+# ======================================================================
+new down guy,???,??????,1.0,?
+new sidewalk guy,???,??????,1.0,?
+
+# ======================================================================
+# UTILITY (PLN / TELKOM)
+# Style: ??? (UNMAPPED - perlu ditentukan)
+# ======================================================================
+PLN,???,??????,1.0,?
+TELKOM,???,??????,1.0,?
+GARDU PLN,???,??????,1.0,?
+RUMAH KABEL TELKOM,???,??????,1.0,?
+
+# ======================================================================
+# COIL / SLACK / SPLITTER
+# Style: ??? (UNMAPPED - perlu ditentukan)
+# ======================================================================
+COIL,???,??????,1.0,?
+FIBER SPARE COIL,???,??????,1.0,?
+SPLITER,???,??????,1.0,?
+
+# ======================================================================
+# OTHER (RADIUS / CVL / dll)
+# Style: ??? (UNMAPPED - perlu ditentukan)
+# ======================================================================
+CVL_RAD,???,??????,1.0,?
+Jumlah Coverage,???,??????,1.0,?
+LARGE TEE RADIUS,???,??????,1.0,?
+TEE RADIUS,???,??????,1.0,?
+
+# ======================================================================
+# EXCLUDED (technical / non-geometry / no KML style needed)
+# ======================================================================
+# 0
+# 00072
+# 00073
+# 00074
+# 00094
+# 000DIST
+# 000DISTRIBUTION CABLE
+# 000EXTP
+# 000FAT
+# 000SW
+# 02___PRT_ALL_AXES
+# 111TEST
+# 11BOUNDARY FAT
+# 11TEST
+# 3_ALL_AXES
+# APD -
+# APPROVAL MATRIX
+# BA
+# BAHAN_CH
+# BASIC MAP
+# BH
+# BLOCK NUMBER
+# BOUNDARY
+# BOUNDARY CLUSTER
+# BOUNDARY CLUSTERPole
+# BT
+# BUILDING
+# BUMI HARAPAN
+# Base Map
+# Basic Map
+# Basic Maps
+# CABLE DISTR INFO
+# CABLE LENGTH
+# CR
+# DEMBE
+# DESIGN SUMMARY
+# DUSUN
+# Defpoints
+# ETIKET
+# ETIKET EMR-FH
+# EXPANSION CORE
+# FIBER SPARE COIL
+# FRAME TEXT
+# Frame Layout
+# GALVANIS
+# GT
+# GTO
+# HUNGGALUWA
+# HUTABOHU
+# JALAN
+# JK
+# KAVLING
+# KELURAHAN
+# LABEL CABLE
+# LCP
+# LUHU
+# Line
+# MANAGEMENT CORE
+# MONITER CORE
+# NAP
+# Nama Jalan
+# PALU
+# PDF2_
+# PERUMAHAN
+# PRE ABD -
+# Point
+# Polygon
+# REGULAR LCP
+# ROAD
+# SERVICE CORE
+# SF -
+# SF PERUMAHAN
+# SHRINKED
+# STREET NAME
+# Sign
+# TAKEOUT
+# TEXT
+# TEXT INFO
+# TITLE BLOCK
+# TPP.
+# TUNGGULO
+# Title Block
+# Total_Route
+# UNTAD
+# Unknown_Line_Type
+# Untitled Folder
+# VEWPORT
+# VIEWPORT
+# arrow
+# hp check
+# manzanas
+# outline
+# output
+# vivienda
+
+# TOTAL: 141 mapped | 21 unmapped | 94 excluded
